@@ -22,7 +22,7 @@ data/interim/market_day.parquet + reject_counts.csv
        ▼ (mandi/engine.py: DuckDB local OLAP engine)
 DuckDB Star Schema (mandi schema: benchmark_day, dimensions)
        │
-       ▼ (sql/views.sql: 8 analytical window-function views)
+       ▼ (sql/views.sql: 7 analytical window-function views)
 data/export/*.csv
        │
        ▼ (Power BI Desktop: Star Schema & DAX measures)
@@ -143,7 +143,7 @@ mandi-price-monitor/
 │   ├── export_for_powerbi.py # Generates CSV datasets for Power BI import
 │   └── run_backtest.py  # Runs historical backtest and prints savings summary
 ├── sql/
-│   └── views.sql        # 8 production SQL views with window functions
+│   └── views.sql        # 7 production SQL views with window functions
 ├── tests/
 │   ├── synth.py         # Realistic synthetic data generator with planted spikes
 │   ├── test_clean.py    # Unit tests for data validation rules
