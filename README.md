@@ -153,7 +153,7 @@ mandi-price-monitor/
 │   ├── export_for_powerbi.py # Generates CSV datasets for Power BI import
 │   └── run_backtest.py  # Runs historical backtest and prints savings summary
 ├── sql/
-│   └── views.sql        # 8 production SQL views with window functions
+│   └── views.sql        # 7 production SQL views with window functions
 ├── tests/
 │   ├── synth.py         # Realistic synthetic data generator with planted spikes
 │   ├── test_clean.py    # Unit tests for data validation rules
