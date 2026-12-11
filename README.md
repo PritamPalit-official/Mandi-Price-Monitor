@@ -1,5 +1,7 @@
 # Fresh-Produce Price-Risk Monitor
 
+[![Python CI](https://github.com/PritamPalit-official/Mandi-Price-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/Mandi-Price-Monitor/actions/workflows/ci.yml)
+
 > An enterprise wholesale market price-risk monitor and procurement decision engine built on multi-year Indian APMC mandi records.
 
 ---
@@ -22,7 +24,7 @@ data/interim/market_day.parquet + reject_counts.csv
        ▼ (mandi/engine.py: DuckDB local OLAP engine)
 DuckDB Star Schema (mandi schema: benchmark_day, dimensions)
        │
-       ▼ (sql/views.sql: 8 analytical window-function views)
+       ▼ (sql/views.sql: 7 analytical window-function views)
 data/export/*.csv
        │
        ▼ (Power BI Desktop: Star Schema & DAX measures)
@@ -49,6 +51,14 @@ data/export/*.csv
   - **Tomato:** $+0.86\%$ average monthly savings (cheaper in 17 months, dearer in 14 months).
   - **Potato:** $+0.54\%$ average monthly savings (cheaper in 21 months, dearer in 12 months).
   - **Onion:** $+0.18\%$ average monthly savings (cheaper in 21 months, dearer in 13 months, worst single month $-119.58\%$ during rapid supply shocks).
+
+### Analytical Previews (Exported Views)
+
+![Supply Shock Radar](images/price_shock_radar.png)
+
+| Spatial Arbitrage & Seasonality | Buy-Timing Backtest & Rejection Audit |
+| :---: | :---: |
+| ![State Spread and Seasonality](images/state_arbitrage_spread.png) | ![Backtest and Data Quality](images/backtest_and_rejects.png) |
 
 ---
 
