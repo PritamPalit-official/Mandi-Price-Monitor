@@ -2,6 +2,8 @@
 
 [![Python CI](https://github.com/PritamPalit-official/Mandi-Price-Monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/Mandi-Price-Monitor/actions/workflows/ci.yml)
 
+**Live Streamlit App:** [https://pritampalit-official-mandi-price-monitor-app-iy0fbn.streamlit.app/](https://pritampalit-official-mandi-price-monitor-app-iy0fbn.streamlit.app/)
+
 > An enterprise wholesale market price-risk monitor and procurement decision engine built on multi-year Indian APMC mandi records.
 
 ---
