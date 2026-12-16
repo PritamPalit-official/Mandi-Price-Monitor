@@ -5,3 +5,4 @@ python-dotenv
 pytest
 google-cloud-bigquery
 db-dtypes
+streamlit>=1.32.0
